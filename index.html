@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inaka Arsitek Cirebon | Desain Interior, Eksterior &amp; Bangun Rumah Sampai Jadi</title>
+<meta name="description" content="Jasa desain interior, desain eksterior, dan pembangunan rumah sampai selesai. Satu tim, satu tanggung jawab, dari konsep hingga serah terima kunci.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#000;--ink:#070A10;--navy:#0B1E3B;--blue:#1F5FBF;--sky:#8DB5EC;--mist:#E8F0FA;--paper:#F6F9FD;--white:#fff;
+  --text:#1A2333;--muted:#5B6678;--line:#D9E2EF;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Manrope',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--sans);color:var(--text);background:var(--white);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.wrap{width:min(1160px,92%);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.2vw,3.2rem)}
+h3{font-size:1.6rem}
+.section{padding:clamp(64px,9vw,120px) 0}
+.lead{color:var(--muted);max-width:56ch;margin-top:16px}
+.btn{display:inline-block;padding:14px 28px;font-weight:600;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;font-family:inherit;transition:background .25s,color .25s,border-color .25s}
+.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{background:#174C9A}
+.btn-line{border-color:rgba(255,255,255,.45);color:#fff}.btn-line:hover{background:#fff;color:var(--ink)}
+
+/* Header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(0,0,0,.92);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-family:var(--serif);font-size:1.7rem;font-weight:700;color:#fff;letter-spacing:.01em}
+.logo span{color:var(--sky)}
+.menu{display:flex;gap:34px;list-style:none;align-items:center}
+.menu a{color:#E4ECF8;font-size:.92rem;font-weight:500;transition:color .2s}
+.menu a:hover{color:var(--sky)}
+.menu .btn{padding:10px 20px;color:#fff}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.8rem;cursor:pointer;line-height:1}
+
+/* Hero */
+.hero{background:radial-gradient(1100px 600px at 80% 30%,#10305f 0%,var(--navy) 38%,var(--black) 100%);color:#fff;min-height:100vh;display:flex;align-items:center;padding:120px 0 70px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6vw,4.8rem);font-weight:600}
+.hero p{color:#C3D2E8;max-width:50ch;margin:24px 0 36px;font-size:1.06rem}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px}
+.draw{width:100%;height:auto}
+.draw path,.draw line,.draw rect,.draw polyline{fill:none;stroke:var(--sky);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.draw .fine{stroke:#4F78B3;stroke-width:1}
+.draw.go *{animation:trace 2.6s cubic-bezier(.6,.1,.2,1) forwards}
+.draw.go *:nth-child(2n){animation-delay:.25s}.draw.go *:nth-child(3n){animation-delay:.5s}.draw.go *:nth-child(5n){animation-delay:.8s}
+@keyframes trace{to{stroke-dashoffset:0}}
+.hero-meta{display:flex;gap:40px;margin-top:48px;padding-top:26px;border-top:1px solid rgba(255,255,255,.16);flex-wrap:wrap}
+.hero-meta b{display:block;font-family:var(--serif);font-size:2.1rem;font-weight:600}
+.hero-meta small{color:#9FB3D1;font-size:.85rem}
+
+/* Layanan */
+.services{background:var(--white)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:52px}
+.svc{padding:38px 32px 34px;background:var(--paper);border-top:3px solid var(--blue)}
+.svc:nth-child(2){background:var(--navy);color:#fff;border-top-color:var(--sky)}
+.svc:nth-child(3){background:var(--black);color:#fff}
+.svc svg{width:44px;height:44px;margin-bottom:22px;stroke:currentColor;fill:none;stroke-width:1.5;color:var(--blue)}
+.svc:nth-child(n+2) svg{color:var(--sky)}
+.svc p{margin:12px 0 18px;color:var(--muted);font-size:.97rem}
+.svc:nth-child(n+2) p{color:#B9C8DF}
+.svc ul{list-style:none;font-size:.92rem}
+.svc li{padding:8px 0;border-top:1px solid var(--line)}
+.svc:nth-child(n+2) li{border-color:rgba(255,255,255,.14)}
+
+/* Proses */
+.process{background:var(--ink);color:#fff}
+.process .lead{color:#9FB3D1}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:56px;counter-reset:s}
+.step{padding:0 22px 0 0;position:relative;counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:42px;height:42px;border:1.5px solid var(--blue);border-radius:50%;font-family:var(--serif);font-size:1.25rem;color:var(--sky);margin-bottom:20px;background:var(--ink);position:relative;z-index:1}
+.step::after{content:"";position:absolute;top:21px;left:42px;right:0;height:1px;background:#244470}
+.step:last-child::after{display:none}
+.step h3{font-size:1.35rem;margin-bottom:8px}
+.step p{font-size:.9rem;color:#9FB3D1;line-height:1.6}
+
+/* Portofolio */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0 34px}
+.filters button{font-family:inherit;font-weight:600;font-size:.9rem;padding:10px 22px;background:none;border:1.5px solid var(--line);color:var(--muted);cursor:pointer;transition:.2s}
+.filters button:hover{border-color:var(--blue);color:var(--blue)}
+.filters button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.work{position:relative;aspect-ratio:4/5;overflow:hidden;color:#fff;display:flex;align-items:flex-end;padding:24px}
+.work.hide{display:none}
+.work::before{content:"";position:absolute;inset:0;background:var(--g);transition:transform .6s}
+.work:hover::before{transform:scale(1.06)}
+.work::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.78),transparent 62%)}
+.work svg{position:absolute;inset:0;width:100%;height:100%;opacity:.28;z-index:1}
+.work svg *{fill:none;stroke:#fff;stroke-width:1.2}
+.work div{position:relative;z-index:2}
+.work small{color:var(--sky);font-weight:600;font-size:.82rem}
+.work h3{font-size:1.5rem;margin-top:2px}
+.note{margin-top:22px;font-size:.85rem;color:var(--muted)}
+
+/* Keunggulan */
+.why{background:var(--paper)}
+.why .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.points{display:grid;gap:0}
+.pt{padding:24px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:20px}
+.pt:first-child{padding-top:0}
+.pt i{width:10px;height:10px;background:var(--blue);margin-top:10px;transform:rotate(45deg)}
+.pt h3{font-size:1.4rem;margin-bottom:4px}
+.pt p{color:var(--muted);font-size:.95rem}
+
+/* Testimoni */
+.testi{background:var(--navy);color:#fff;text-align:center}
+.quote{max-width:780px;margin:44px auto 0;min-height:230px}
+.quote blockquote{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.15rem);line-height:1.35;font-weight:500}
+.quote cite{display:block;margin-top:24px;font-style:normal;color:var(--sky);font-size:.95rem}
+.dots{display:flex;justify-content:center;gap:10px;margin-top:30px}
+.dots button{width:34px;height:4px;border:0;background:#355583;cursor:pointer;padding:0}
+.dots button.on{background:var(--sky)}
+
+/* Kontak */
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.info{margin-top:32px;display:grid;gap:14px;font-size:.98rem}
+.info b{display:block;color:var(--navy)}
+form{background:var(--black);padding:38px;color:#fff;display:grid;gap:16px}
+label{font-size:.85rem;color:#B9C8DF;font-weight:600}
+input,select,textarea{width:100%;margin-top:6px;padding:13px 14px;font:inherit;color:#fff;background:#0E1522;border:1px solid #27385A;border-radius:0}
+input:focus,select:focus,textarea:focus{border-color:var(--sky);outline:none}
+textarea{min-height:110px;resize:vertical}
+.err{color:#FF9B9B;font-size:.82rem;min-height:1em;display:block;margin-top:4px}
+
+footer{background:var(--black);color:#8DA2C4;padding:34px 0;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;right:20px;bottom:20px;z-index:40;background:var(--blue);color:#fff;padding:13px 22px;font-weight:700;font-size:.9rem;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.wa:hover{background:#174C9A}
+
+@media(max-width:960px){
+  .hero .wrap,.why .wrap,.contact .wrap{grid-template-columns:1fr;gap:40px}
+  .hero .art{order:-1;max-width:420px}
+  .grid3,.works{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr;gap:28px}
+  .step{padding-left:62px}.step::before{position:absolute;left:0;top:0;margin:0}
+  .step::after{top:42px;bottom:-28px;left:21px;right:auto;width:1px;height:auto}
+}
+@media(max-width:700px){
+  .burger{display:block}
+  .menu{position:fixed;inset:76px 0 auto;background:var(--black);flex-direction:column;padding:26px 0 34px;gap:22px;display:none}
+  .menu.open{display:flex}
+  .grid3,.works{grid-template-columns:1fr}
+  .work{aspect-ratio:16/11}
+  form{padding:26px}
+  .hero{padding-top:100px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .draw *{stroke-dashoffset:0!important;animation:none!important}
+  .work::before{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#beranda" class="logo">Inaka Arsitek<span>.</span></a>
+    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false">&#9776;</button>
+    <ul class="menu" id="menu">
+      <li><a href="#layanan">Layanan</a></li>
+      <li><a href="#proses">Proses</a></li>
+      <li><a href="#proyek">Proyek</a></li>
+      <li><a href="#keunggulan">Keunggulan</a></li>
+      <li><a href="#kontak" class="btn btn-blue">Konsultasi gratis</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="beranda">
+  <div class="wrap">
+    <div>
+      <h1>Rumah yang dirancang tenang, dibangun sampai tuntas.</h1>
+      <p>Inaka Arsitek Cirebon menangani desain interior, desain eksterior, dan pembangunan dalam satu tim. Anda tidak perlu mengatur arsitek, desainer, dan kontraktor yang berbeda.</p>
+      <div class="cta">
+        <a href="#kontak" class="btn btn-blue">Jadwalkan konsultasi</a>
+        <a href="#proyek" class="btn btn-line">Lihat proyek kami</a>
+      </div>
+      <div class="hero-meta">
+        <div><b data-count="150">0</b><small>Proyek selesai</small></div>
+        <div><b data-count="12">0</b><small>Tahun pengalaman</small></div>
+        <div><b data-count="98">0</b><small>% klien puas</small></div>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg class="draw" id="draw" viewBox="0 0 480 400" pathLength="1">
+        <line x1="20" y1="350" x2="460" y2="350" pathLength="1"/>
+        <path d="M70 350V190L240 80l170 110v160" pathLength="1"/>
+        <polyline points="50 200 240 70 430 200" pathLength="1"/>
+        <rect x="110" y="215" width="110" height="135" pathLength="1"/>
+        <rect x="250" y="215" width="110" height="80" pathLength="1"/>
+        <line x1="305" y1="215" x2="305" y2="295" pathLength="1"/>
+        <line x1="250" y1="255" x2="360" y2="255" pathLength="1"/>
+        <rect x="200" y="125" width="80" height="50" pathLength="1"/>
+        <line x1="240" y1="125" x2="240" y2="175" pathLength="1"/>
+        <path class="fine" d="M70 190H410M70 320H410M20 380h440" pathLength="1"/>
+        <path class="fine" d="M450 80v270M440 80h20M440 350h20" pathLength="1"/>
+        <path d="M130 350v-70a18 18 0 0 1 36 0v70" pathLength="1"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="section services" id="layanan">
+  <div class="wrap">
+    <h2>Tiga layanan, satu tanggung jawab</h2>
+    <p class="lead">Pilih satu layanan saja, atau gabungkan ketiganya. Anggaran, jadwal, dan kualitas tetap dipegang oleh satu tim.</p>
+    <div class="grid3">
+      <article class="svc">
+        <svg viewBox="0 0 48 48"><path d="M6 40V22h36v18M10 22v-6a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v6M4 40h40M12 40v4M36 40v4"/></svg>
+        <h3>Desain interior</h3>
+        <p>Ruang yang nyaman dipakai setiap hari, dengan material alami dan pencahayaan yang tepat.</p>
+        <ul><li>Konsep dan moodboard</li><li>Layout dan gambar kerja</li><li>Furnitur custom dan kitchen set</li><li>Visual 3D realistis</li></ul>
+      </article>
+      <article class="svc">
+        <svg viewBox="0 0 48 48"><path d="M6 42V20L24 6l18 14v22M6 42h36M18 42V28h12v14M24 6v-2"/></svg>
+        <h3>Desain eksterior</h3>
+        <p>Fasad, taman, dan area luar yang memberi kesan pertama yang kuat dan tahan cuaca tropis.</p>
+        <ul><li>Desain fasad dan tampak bangunan</li><li>Lansekap dan taman</li><li>Carport, kanopi, dan pagar</li><li>Pemilihan material tahan cuaca</li></ul>
+      </article>
+      <article class="svc">
+        <svg viewBox="0 0 48 48"><path d="M4 42h40M8 42V16h16v26M24 42V8h16v34M13 22h6M13 30h6M29 16h6M29 24h6M29 32h6"/></svg>
+        <h3>Bangun sampai jadi</h3>
+        <p>Dari pondasi hingga serah terima kunci, dengan laporan progres mingguan dan anggaran yang jelas.</p>
+        <ul><li>Rencana anggaran biaya (RAB) rinci</li><li>Pengawasan harian di lokasi</li><li>Tukang dan material terseleksi</li><li>Garansi pekerjaan</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section process" id="proses">
+  <div class="wrap">
+    <h2>Dari ide sampai serah terima kunci</h2>
+    <p class="lead">Lima tahap yang jelas, supaya Anda selalu tahu apa yang sedang dikerjakan.</p>
+    <div class="steps">
+      <div class="step"><h3>Konsultasi</h3><p>Kami mendengar kebutuhan, gaya hidup, dan anggaran Anda. Survei lokasi dilakukan jika diperlukan.</p></div>
+      <div class="step"><h3>Konsep desain</h3><p>Denah, moodboard, dan visual 3D. Revisi dilakukan sampai Anda yakin.</p></div>
+      <div class="step"><h3>Anggaran</h3><p>RAB tertulis per item pekerjaan, tanpa biaya tersembunyi, lengkap dengan jadwal.</p></div>
+      <div class="step"><h3>Pembangunan</h3><p>Pengerjaan diawasi setiap hari. Laporan foto dikirim setiap minggu.</p></div>
+      <div class="step"><h3>Serah terima</h3><p>Pemeriksaan bersama, perbaikan akhir, lalu masa garansi dimulai.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="proyek">
+  <div class="wrap">
+    <h2>Proyek pilihan</h2>
+    <p class="lead">Beberapa hasil kerja kami. Setiap proyek dimulai dari pertanyaan yang sama: bagaimana ruang ini akan dipakai?</p>
+    <div class="filters" id="filters" role="group" aria-label="Filter proyek">
+      <button class="on" data-f="all">Semua</button>
+      <button data-f="interior">Interior</button>
+      <button data-f="eksterior">Eksterior</button>
+      <button data-f="bangun">Bangun rumah</button>
+    </div>
+    <div class="works" id="works">
+      <a href="#kontak" class="work" data-c="interior" style="--g:linear-gradient(135deg,#1F5FBF,#0B1E3B)"><svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice"><rect x="15" y="60" width="70" height="25"/><rect x="22" y="48" width="56" height="12"/><path d="M10 95h80M50 10v28M40 38h20"/></svg><div><small>Interior</small><h3>Ruang keluarga Dago</h3></div></a>
+      <a href="#kontak" class="work" data-c="eksterior" style="--g:linear-gradient(160deg,#0B1E3B,#000)"><svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice"><path d="M12 90V55l38-28 38 28v35M12 90h76M40 90V68h20v22"/></svg><div><small>Eksterior</small><h3>Fasad rumah tropis modern</h3></div></a>
+      <a href="#kontak" class="work" data-c="bangun" style="--g:linear-gradient(120deg,#3A78D1,#070A10)"><svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice"><path d="M10 95h80M18 95V45h28v50M46 95V25h36v70M24 55h16M24 70h16M54 40h20M54 58h20M54 76h20"/></svg><div><small>Bangun rumah</small><h3>Rumah dua lantai Lembang</h3></div></a>
+      <a href="#kontak" class="work" data-c="interior" style="--g:linear-gradient(200deg,#0B1E3B,#1F5FBF)"><svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice"><rect x="12" y="35" width="76" height="50"/><path d="M12 55h76M38 35v50M62 35v50"/></svg><div><small>Interior</small><h3>Dapur dan pantry</h3></div></a>
+      <a href="#kontak" class="work" data-c="eksterior" style="--g:linear-gradient(145deg,#174C9A,#000)"><svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice"><circle cx="30" cy="50" r="14"/><circle cx="64" cy="58" r="18"/><path d="M10 95h80M30 64v31M64 76v19"/></svg><div><small>Eksterior</small><h3>Taman dan kolam belakang</h3></div></a>
+      <a href="#kontak" class="work" data-c="bangun" style="--g:linear-gradient(170deg,#000,#1F5FBF)"><svg viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice"><path d="M8 95h84M14 95V50l36-24 36 24v45M34 95V70h14v25M58 60h18v14H58z"/></svg><div><small>Bangun rumah</small><h3>Villa satu lantai Ciwidey</h3></div></a>
+    </div>
+    <p class="note">Gambar proyek di atas masih berupa placeholder. Ganti dengan foto asli Anda lewat properti background pada atribut style tiap kartu.</p>
+  </div>
+</section>
+
+<section class="section why" id="keunggulan">
+  <div class="wrap">
+    <div>
+      <h2>Kenapa memilih Inaka Arsitek</h2>
+      <p class="lead">Kami bekerja seperti tim kecil yang teliti, bukan pabrik proyek. Setiap rumah ditangani langsung oleh orang yang sama dari awal sampai akhir.</p>
+    </div>
+    <div class="points">
+      <div class="pt"><i></i><div><h3>Satu tim dari awal sampai akhir</h3><p>Desainer dan pelaksana lapangan bekerja bersama, jadi hasil bangunan sesuai gambar.</p></div></div>
+      <div class="pt"><i></i><div><h3>Anggaran transparan</h3><p>RAB dibuat per item. Perubahan biaya selalu didiskusikan sebelum dikerjakan.</p></div></div>
+      <div class="pt"><i></i><div><h3>Material alami dan awet</h3><p>Kayu, batu, dan warna netral yang menua dengan baik di iklim tropis.</p></div></div>
+      <div class="pt"><i></i><div><h3>Garansi dan layanan purna jual</h3><p>Pekerjaan bermasalah setelah serah terima kami perbaiki sesuai masa garansi.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section testi" id="testimoni">
+  <div class="wrap">
+    <h2>Kata klien kami</h2>
+    <div class="quote" id="quote" aria-live="polite"></div>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<section class="section contact" id="kontak">
+  <div class="wrap">
+    <div>
+      <h2>Ceritakan rencana rumah Anda</h2>
+      <p class="lead">Konsultasi awal gratis. Isi formulir, dan pesan Anda akan terbuka langsung di WhatsApp tim kami.</p>
+      <div class="info">
+        <div><b>Studio</b>Griya Taman Suci, Mundu, Kab. Cirebon</div>
+        <div><b>WhatsApp</b>+62 897-7246-523</div>
+        <div><b>Email</b>iffanjuser@gmail.com</div>
+        <div><b>Jam kerja</b>Senin sampai Sabtu, 09.00 sampai 17.00 WIB</div>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <div><label for="nama">Nama</label><input id="nama" name="nama" autocomplete="name"><span class="err" data-for="nama"></span></div>
+      <div><label for="layanan-pilih">Layanan yang dibutuhkan</label>
+        <select id="layanan-pilih"><option>Desain interior</option><option>Desain eksterior</option><option>Bangun rumah sampai jadi</option><option>Interior, eksterior, dan bangun</option></select></div>
+      <div><label for="lokasi">Lokasi proyek</label><input id="lokasi" autocomplete="address-level2"><span class="err" data-for="lokasi"></span></div>
+      <div><label for="pesan">Ceritakan kebutuhan Anda</label><textarea id="pesan"></textarea></div>
+      <button type="submit" class="btn btn-blue">Kirim lewat WhatsApp</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr"></span> Inaka Arsitek Cirebon. Seluruh hak cipta dilindungi.</span>
+    <span>Interior &middot; Eksterior &middot; Konstruksi</span>
+  </div>
+</footer>
+<a class="wa" href="https://wa.me/628977246523" target="_blank" rel="noopener">Chat WhatsApp</a>
+
+<script>
+(function(){
+  var WA='628977246523'; // ganti dengan nomor WhatsApp Anda (format 62xxx tanpa +)
+  var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+
+  // header solid saat scroll
+  var hd=$('#top');function onS(){hd.classList.toggle('solid',window.scrollY>40)}onS();window.addEventListener('scroll',onS,{passive:true});
+
+  // menu mobile
+  var bg=$('#burger'),mn=$('#menu');
+  bg.addEventListener('click',function(){var o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+  $$('a',mn).forEach(function(a){a.addEventListener('click',function(){mn.classList.remove('open');bg.setAttribute('aria-expanded','false')})});
+
+  // animasi gambar garis + hitung angka (sekali saat halaman dibuka)
+  requestAnimationFrame(function(){$('#draw').classList.add('go')});
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  $$('[data-count]').forEach(function(el){
+    var t=+el.dataset.count,s=null;
+    if(reduce){el.textContent=t+'+';return}
+    (function step(ts){s=s||ts;var p=Math.min((ts-s)/1600,1);el.textContent=Math.round(t*(1-Math.pow(1-p,3)))+(p===1?'+':'');if(p<1)requestAnimationFrame(step)})(performance.now());
+  });
+
+  // filter proyek
+  $$('#filters button').forEach(function(b){
+    b.addEventListener('click',function(){
+      $$('#filters button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+      $$('.work').forEach(function(w){w.classList.toggle('hide',b.dataset.f!=='all'&&w.dataset.c!==b.dataset.f)});
+    });
+  });
+
+  // testimoni
+  var T=[
+    ['Dari gambar sampai rumahnya berdiri, kami tidak pernah merasa jalan sendiri. Hasilnya persis seperti yang dijanjikan di visual 3D.','Rina dan Dimas, rumah dua lantai di Lembang'],
+    ['Anggaran dijelaskan per item sejak awal. Saat ada perubahan, mereka bicara dulu sebelum mengerjakan. Itu yang membuat kami percaya.','Pak Hendra, renovasi fasad dan taman'],
+    ['Kitchen set dan ruang keluarga terasa hangat dan rapi. Teman-teman selalu bertanya siapa desainernya.','Bu Sari, interior apartemen di Dago']
+  ],qi=0,qt,qb=$('#quote'),dt=$('#dots');
+  T.forEach(function(_,i){var b=document.createElement('button');b.setAttribute('aria-label','Testimoni '+(i+1));b.addEventListener('click',function(){show(i,true)});dt.appendChild(b)});
+  function show(i,manual){
+    qi=i;qb.innerHTML='';var b=document.createElement('blockquote'),c=document.createElement('cite');
+    b.textContent='\u201C'+T[i][0]+'\u201D';c.textContent=T[i][1];qb.appendChild(b);qb.appendChild(c);
+    $$('button',dt).forEach(function(d,k){d.classList.toggle('on',k===i)});
+    clearInterval(qt);if(!reduce)qt=setInterval(function(){show((qi+1)%T.length)},7000);
+  }
+  show(0);
+
+  // formulir -> WhatsApp
+  var f=$('#form');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();var ok=true;
+    ['nama','lokasi'].forEach(function(id){
+      var el=$('#'+id),er=$('.err[data-for='+id+']');
+      if(!el.value.trim()){er.textContent='Wajib diisi.';ok=false}else er.textContent='';
+    });
+    if(!ok)return;
+    var m='Halo Inaka Arsitek Cirebon, saya '+$('#nama').value.trim()+'.\nLayanan: '+$('#layanan-pilih').value+'\nLokasi proyek: '+$('#lokasi').value.trim()+'\nKebutuhan: '+($('#pesan').value.trim()||'-');
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank','noopener');
+  });
+
+  $('#yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
